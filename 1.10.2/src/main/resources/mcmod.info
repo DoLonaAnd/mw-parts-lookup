@@ -1,0 +1,8 @@
+[{
+  "modid": "mwparts",
+  "name": "MW Parts Lookup",
+  "description": "Modern Warfare の銃に付けられるパーツ（スコープ・サプレッサー・マガジンなど）や、パーツを付けられる銃をチャットコマンド /mwparts で調べる。クライアント専用。",
+  "version": "1.0.0",
+  "mcversion": "1.10.2",
+  "authorList": ["Claude"]
+}]
